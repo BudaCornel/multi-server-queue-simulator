@@ -1,0 +1,1093 @@
+Time 0
+Waiting clients: (1,3,2) (4,3,4) (9,3,3) (5,4,3) (7,4,3) (8,6,4) (6,7,3) (2,8,3) (3,9,4) (10,10,3)
+Queue 1: closed
+Queue 2: closed
+
+Time 1
+Waiting clients: (1,3,2) (4,3,4) (9,3,3) (5,4,3) (7,4,3) (8,6,4) (6,7,3) (2,8,3) (3,9,4) (10,10,3)
+Queue 1: closed
+Queue 2: closed
+
+Time 2
+Waiting clients: (1,3,2) (4,3,4) (9,3,3) (5,4,3) (7,4,3) (8,6,4) (6,7,3) (2,8,3) (3,9,4) (10,10,3)
+Queue 1: closed
+Queue 2: closed
+
+Task 1 (arr=3, srv=2) -> Queue 1
+Task 4 (arr=3, srv=4) -> Queue 2
+Task 9 (arr=3, srv=3) -> Queue 1
+Time 3
+Waiting clients: (5,4,3) (7,4,3) (8,6,4) (6,7,3) (2,8,3) (3,9,4) (10,10,3)
+Queue 1: (1,3,2) (9,3,3)
+Queue 2: (4,3,4)
+
+Task 5 (arr=4, srv=3) -> Queue 2
+Task 7 (arr=4, srv=3) -> Queue 1
+Time 4
+Waiting clients: (8,6,4) (6,7,3) (2,8,3) (3,9,4) (10,10,3)
+Queue 1: (1,3,1) (9,3,3) (7,4,3)
+Queue 2: (4,3,3) (5,4,3)
+
+Time 5
+Waiting clients: (8,6,4) (6,7,3) (2,8,3) (3,9,4) (10,10,3)
+Queue 1: (9,3,3) (7,4,3)
+Queue 2: (4,3,2) (5,4,3)
+
+Task 8 (arr=6, srv=4) -> Queue 2
+Time 6
+Waiting clients: (6,7,3) (2,8,3) (3,9,4) (10,10,3)
+Queue 1: (9,3,2) (7,4,3)
+Queue 2: (4,3,1) (5,4,3) (8,6,4)
+
+Task 6 (arr=7, srv=3) -> Queue 1
+Time 7
+Waiting clients: (2,8,3) (3,9,4) (10,10,3)
+Queue 1: (9,3,1) (7,4,3) (6,7,3)
+Queue 2: (5,4,3) (8,6,4)
+
+Task 2 (arr=8, srv=3) -> Queue 1
+Time 8
+Waiting clients: (3,9,4) (10,10,3)
+Queue 1: (7,4,3) (6,7,3) (2,8,3)
+Queue 2: (5,4,2) (8,6,4)
+
+Task 3 (arr=9, srv=4) -> Queue 2
+Time 9
+Waiting clients: (10,10,3)
+Queue 1: (7,4,2) (6,7,3) (2,8,3)
+Queue 2: (5,4,1) (8,6,4) (3,9,4)
+
+Task 10 (arr=10, srv=3) -> Queue 1
+Time 10
+Waiting clients: none
+Queue 1: (7,4,1) (6,7,3) (2,8,3) (10,10,3)
+Queue 2: (8,6,4) (3,9,4)
+
+Time 11
+Waiting clients: none
+Queue 1: (6,7,3) (2,8,3) (10,10,3)
+Queue 2: (8,6,3) (3,9,4)
+
+Time 12
+Waiting clients: none
+Queue 1: (6,7,2) (2,8,3) (10,10,3)
+Queue 2: (8,6,2) (3,9,4)
+
+Time 13
+Waiting clients: none
+Queue 1: (6,7,1) (2,8,3) (10,10,3)
+Queue 2: (8,6,1) (3,9,4)
+
+Time 14
+Waiting clients: none
+Queue 1: (2,8,3) (10,10,3)
+Queue 2: (3,9,4)
+
+Time 15
+Waiting clients: none
+Queue 1: (2,8,2) (10,10,3)
+Queue 2: (3,9,3)
+
+Time 16
+Waiting clients: none
+Queue 1: (2,8,1) (10,10,3)
+Queue 2: (3,9,2)
+
+Time 17
+Waiting clients: none
+Queue 1: (10,10,3)
+Queue 2: (3,9,1)
+
+Time 18
+Waiting clients: none
+Queue 1: (10,10,2)
+Queue 2: closed
+
+Time 19
+Waiting clients: none
+Queue 1: (10,10,1)
+Queue 2: closed
+
+Time 20
+Waiting clients: none
+Queue 1: closed
+Queue 2: closed
+
+Time 21
+Waiting clients: none
+Queue 1: closed
+Queue 2: closed
+
+Time 22
+Waiting clients: none
+Queue 1: closed
+Queue 2: closed
+
+Time 23
+Waiting clients: none
+Queue 1: closed
+Queue 2: closed
+
+Time 24
+Waiting clients: none
+Queue 1: closed
+Queue 2: closed
+
+Time 25
+Waiting clients: none
+Queue 1: closed
+Queue 2: closed
+
+Time 26
+Waiting clients: none
+Queue 1: closed
+Queue 2: closed
+
+Time 27
+Waiting clients: none
+Queue 1: closed
+Queue 2: closed
+
+Time 28
+Waiting clients: none
+Queue 1: closed
+Queue 2: closed
+
+Time 29
+Waiting clients: none
+Queue 1: closed
+Queue 2: closed
+
+Time 0
+Waiting clients: (2,26,8) (3,27,7) (10,28,8) (8,32,8) (7,57,5) (6,74,8) (1,75,4) (5,81,4) (9,91,8) (4,96,3)
+Queue 1: closed
+Queue 2: closed
+
+Time 1
+Waiting clients: (2,26,8) (3,27,7) (10,28,8) (8,32,8) (7,57,5) (6,74,8) (1,75,4) (5,81,4) (9,91,8) (4,96,3)
+Queue 1: closed
+Queue 2: closed
+
+Time 2
+Waiting clients: (2,26,8) (3,27,7) (10,28,8) (8,32,8) (7,57,5) (6,74,8) (1,75,4) (5,81,4) (9,91,8) (4,96,3)
+Queue 1: closed
+Queue 2: closed
+
+Time 3
+Waiting clients: (2,26,8) (3,27,7) (10,28,8) (8,32,8) (7,57,5) (6,74,8) (1,75,4) (5,81,4) (9,91,8) (4,96,3)
+Queue 1: closed
+Queue 2: closed
+
+Time 4
+Waiting clients: (2,26,8) (3,27,7) (10,28,8) (8,32,8) (7,57,5) (6,74,8) (1,75,4) (5,81,4) (9,91,8) (4,96,3)
+Queue 1: closed
+Queue 2: closed
+
+Time 5
+Waiting clients: (2,26,8) (3,27,7) (10,28,8) (8,32,8) (7,57,5) (6,74,8) (1,75,4) (5,81,4) (9,91,8) (4,96,3)
+Queue 1: closed
+Queue 2: closed
+
+Time 6
+Waiting clients: (2,26,8) (3,27,7) (10,28,8) (8,32,8) (7,57,5) (6,74,8) (1,75,4) (5,81,4) (9,91,8) (4,96,3)
+Queue 1: closed
+Queue 2: closed
+
+Time 7
+Waiting clients: (2,26,8) (3,27,7) (10,28,8) (8,32,8) (7,57,5) (6,74,8) (1,75,4) (5,81,4) (9,91,8) (4,96,3)
+Queue 1: closed
+Queue 2: closed
+
+Time 8
+Waiting clients: (2,26,8) (3,27,7) (10,28,8) (8,32,8) (7,57,5) (6,74,8) (1,75,4) (5,81,4) (9,91,8) (4,96,3)
+Queue 1: closed
+Queue 2: closed
+
+Time 9
+Waiting clients: (2,26,8) (3,27,7) (10,28,8) (8,32,8) (7,57,5) (6,74,8) (1,75,4) (5,81,4) (9,91,8) (4,96,3)
+Queue 1: closed
+Queue 2: closed
+
+Time 10
+Waiting clients: (2,26,8) (3,27,7) (10,28,8) (8,32,8) (7,57,5) (6,74,8) (1,75,4) (5,81,4) (9,91,8) (4,96,3)
+Queue 1: closed
+Queue 2: closed
+
+Time 11
+Waiting clients: (2,26,8) (3,27,7) (10,28,8) (8,32,8) (7,57,5) (6,74,8) (1,75,4) (5,81,4) (9,91,8) (4,96,3)
+Queue 1: closed
+Queue 2: closed
+
+Time 12
+Waiting clients: (2,26,8) (3,27,7) (10,28,8) (8,32,8) (7,57,5) (6,74,8) (1,75,4) (5,81,4) (9,91,8) (4,96,3)
+Queue 1: closed
+Queue 2: closed
+
+Time 13
+Waiting clients: (2,26,8) (3,27,7) (10,28,8) (8,32,8) (7,57,5) (6,74,8) (1,75,4) (5,81,4) (9,91,8) (4,96,3)
+Queue 1: closed
+Queue 2: closed
+
+Time 14
+Waiting clients: (2,26,8) (3,27,7) (10,28,8) (8,32,8) (7,57,5) (6,74,8) (1,75,4) (5,81,4) (9,91,8) (4,96,3)
+Queue 1: closed
+Queue 2: closed
+
+Time 15
+Waiting clients: (2,26,8) (3,27,7) (10,28,8) (8,32,8) (7,57,5) (6,74,8) (1,75,4) (5,81,4) (9,91,8) (4,96,3)
+Queue 1: closed
+Queue 2: closed
+
+Time 16
+Waiting clients: (2,26,8) (3,27,7) (10,28,8) (8,32,8) (7,57,5) (6,74,8) (1,75,4) (5,81,4) (9,91,8) (4,96,3)
+Queue 1: closed
+Queue 2: closed
+
+Time 17
+Waiting clients: (2,26,8) (3,27,7) (10,28,8) (8,32,8) (7,57,5) (6,74,8) (1,75,4) (5,81,4) (9,91,8) (4,96,3)
+Queue 1: closed
+Queue 2: closed
+
+Time 18
+Waiting clients: (2,26,8) (3,27,7) (10,28,8) (8,32,8) (7,57,5) (6,74,8) (1,75,4) (5,81,4) (9,91,8) (4,96,3)
+Queue 1: closed
+Queue 2: closed
+
+Time 19
+Waiting clients: (2,26,8) (3,27,7) (10,28,8) (8,32,8) (7,57,5) (6,74,8) (1,75,4) (5,81,4) (9,91,8) (4,96,3)
+Queue 1: closed
+Queue 2: closed
+
+Time 20
+Waiting clients: (2,26,8) (3,27,7) (10,28,8) (8,32,8) (7,57,5) (6,74,8) (1,75,4) (5,81,4) (9,91,8) (4,96,3)
+Queue 1: closed
+Queue 2: closed
+
+Time 21
+Waiting clients: (2,26,8) (3,27,7) (10,28,8) (8,32,8) (7,57,5) (6,74,8) (1,75,4) (5,81,4) (9,91,8) (4,96,3)
+Queue 1: closed
+Queue 2: closed
+
+Time 22
+Waiting clients: (2,26,8) (3,27,7) (10,28,8) (8,32,8) (7,57,5) (6,74,8) (1,75,4) (5,81,4) (9,91,8) (4,96,3)
+Queue 1: closed
+Queue 2: closed
+
+Time 23
+Waiting clients: (2,26,8) (3,27,7) (10,28,8) (8,32,8) (7,57,5) (6,74,8) (1,75,4) (5,81,4) (9,91,8) (4,96,3)
+Queue 1: closed
+Queue 2: closed
+
+Time 24
+Waiting clients: (2,26,8) (3,27,7) (10,28,8) (8,32,8) (7,57,5) (6,74,8) (1,75,4) (5,81,4) (9,91,8) (4,96,3)
+Queue 1: closed
+Queue 2: closed
+
+Time 25
+Waiting clients: (2,26,8) (3,27,7) (10,28,8) (8,32,8) (7,57,5) (6,74,8) (1,75,4) (5,81,4) (9,91,8) (4,96,3)
+Queue 1: closed
+Queue 2: closed
+
+Task 2 (arr=26, srv=8) -> Queue 1
+Time 26
+Waiting clients: (3,27,7) (10,28,8) (8,32,8) (7,57,5) (6,74,8) (1,75,4) (5,81,4) (9,91,8) (4,96,3)
+Queue 1: (2,26,8)
+Queue 2: closed
+
+Task 3 (arr=27, srv=7) -> Queue 2
+Time 27
+Waiting clients: (10,28,8) (8,32,8) (7,57,5) (6,74,8) (1,75,4) (5,81,4) (9,91,8) (4,96,3)
+Queue 1: (2,26,7)
+Queue 2: (3,27,7)
+
+Task 10 (arr=28, srv=8) -> Queue 1
+Time 28
+Waiting clients: (8,32,8) (7,57,5) (6,74,8) (1,75,4) (5,81,4) (9,91,8) (4,96,3)
+Queue 1: (2,26,6) (10,28,8)
+Queue 2: (3,27,6)
+
+Time 29
+Waiting clients: (8,32,8) (7,57,5) (6,74,8) (1,75,4) (5,81,4) (9,91,8) (4,96,3)
+Queue 1: (2,26,5) (10,28,8)
+Queue 2: (3,27,5)
+
+=== SIMULATION SUMMARY ===
+Tasks processed:      3
+Average waiting time: 2.00 seconds
+Average service time: 7.67 seconds
+Peak load:            11 tasks at time=26
+Time 0
+Waiting clients: (6,27,3) (1,55,9) (8,61,9) (2,65,8) (5,67,6) (3,68,7) (4,72,4) (10,78,3) (9,91,6) (7,96,5)
+Queue 1: closed
+Queue 2: closed
+
+Time 1
+Waiting clients: (6,27,3) (1,55,9) (8,61,9) (2,65,8) (5,67,6) (3,68,7) (4,72,4) (10,78,3) (9,91,6) (7,96,5)
+Queue 1: closed
+Queue 2: closed
+
+Time 2
+Waiting clients: (6,27,3) (1,55,9) (8,61,9) (2,65,8) (5,67,6) (3,68,7) (4,72,4) (10,78,3) (9,91,6) (7,96,5)
+Queue 1: closed
+Queue 2: closed
+
+Time 3
+Waiting clients: (6,27,3) (1,55,9) (8,61,9) (2,65,8) (5,67,6) (3,68,7) (4,72,4) (10,78,3) (9,91,6) (7,96,5)
+Queue 1: closed
+Queue 2: closed
+
+Time 4
+Waiting clients: (6,27,3) (1,55,9) (8,61,9) (2,65,8) (5,67,6) (3,68,7) (4,72,4) (10,78,3) (9,91,6) (7,96,5)
+Queue 1: closed
+Queue 2: closed
+
+Time 5
+Waiting clients: (6,27,3) (1,55,9) (8,61,9) (2,65,8) (5,67,6) (3,68,7) (4,72,4) (10,78,3) (9,91,6) (7,96,5)
+Queue 1: closed
+Queue 2: closed
+
+Time 6
+Waiting clients: (6,27,3) (1,55,9) (8,61,9) (2,65,8) (5,67,6) (3,68,7) (4,72,4) (10,78,3) (9,91,6) (7,96,5)
+Queue 1: closed
+Queue 2: closed
+
+Time 7
+Waiting clients: (6,27,3) (1,55,9) (8,61,9) (2,65,8) (5,67,6) (3,68,7) (4,72,4) (10,78,3) (9,91,6) (7,96,5)
+Queue 1: closed
+Queue 2: closed
+
+Time 8
+Waiting clients: (6,27,3) (1,55,9) (8,61,9) (2,65,8) (5,67,6) (3,68,7) (4,72,4) (10,78,3) (9,91,6) (7,96,5)
+Queue 1: closed
+Queue 2: closed
+
+Time 9
+Waiting clients: (6,27,3) (1,55,9) (8,61,9) (2,65,8) (5,67,6) (3,68,7) (4,72,4) (10,78,3) (9,91,6) (7,96,5)
+Queue 1: closed
+Queue 2: closed
+
+Time 10
+Waiting clients: (6,27,3) (1,55,9) (8,61,9) (2,65,8) (5,67,6) (3,68,7) (4,72,4) (10,78,3) (9,91,6) (7,96,5)
+Queue 1: closed
+Queue 2: closed
+
+Time 11
+Waiting clients: (6,27,3) (1,55,9) (8,61,9) (2,65,8) (5,67,6) (3,68,7) (4,72,4) (10,78,3) (9,91,6) (7,96,5)
+Queue 1: closed
+Queue 2: closed
+
+Time 12
+Waiting clients: (6,27,3) (1,55,9) (8,61,9) (2,65,8) (5,67,6) (3,68,7) (4,72,4) (10,78,3) (9,91,6) (7,96,5)
+Queue 1: closed
+Queue 2: closed
+
+Time 13
+Waiting clients: (6,27,3) (1,55,9) (8,61,9) (2,65,8) (5,67,6) (3,68,7) (4,72,4) (10,78,3) (9,91,6) (7,96,5)
+Queue 1: closed
+Queue 2: closed
+
+Time 14
+Waiting clients: (6,27,3) (1,55,9) (8,61,9) (2,65,8) (5,67,6) (3,68,7) (4,72,4) (10,78,3) (9,91,6) (7,96,5)
+Queue 1: closed
+Queue 2: closed
+
+Time 15
+Waiting clients: (6,27,3) (1,55,9) (8,61,9) (2,65,8) (5,67,6) (3,68,7) (4,72,4) (10,78,3) (9,91,6) (7,96,5)
+Queue 1: closed
+Queue 2: closed
+
+Time 16
+Waiting clients: (6,27,3) (1,55,9) (8,61,9) (2,65,8) (5,67,6) (3,68,7) (4,72,4) (10,78,3) (9,91,6) (7,96,5)
+Queue 1: closed
+Queue 2: closed
+
+Time 17
+Waiting clients: (6,27,3) (1,55,9) (8,61,9) (2,65,8) (5,67,6) (3,68,7) (4,72,4) (10,78,3) (9,91,6) (7,96,5)
+Queue 1: closed
+Queue 2: closed
+
+Time 18
+Waiting clients: (6,27,3) (1,55,9) (8,61,9) (2,65,8) (5,67,6) (3,68,7) (4,72,4) (10,78,3) (9,91,6) (7,96,5)
+Queue 1: closed
+Queue 2: closed
+
+Time 19
+Waiting clients: (6,27,3) (1,55,9) (8,61,9) (2,65,8) (5,67,6) (3,68,7) (4,72,4) (10,78,3) (9,91,6) (7,96,5)
+Queue 1: closed
+Queue 2: closed
+
+Time 20
+Waiting clients: (6,27,3) (1,55,9) (8,61,9) (2,65,8) (5,67,6) (3,68,7) (4,72,4) (10,78,3) (9,91,6) (7,96,5)
+Queue 1: closed
+Queue 2: closed
+
+Time 21
+Waiting clients: (6,27,3) (1,55,9) (8,61,9) (2,65,8) (5,67,6) (3,68,7) (4,72,4) (10,78,3) (9,91,6) (7,96,5)
+Queue 1: closed
+Queue 2: closed
+
+Time 22
+Waiting clients: (6,27,3) (1,55,9) (8,61,9) (2,65,8) (5,67,6) (3,68,7) (4,72,4) (10,78,3) (9,91,6) (7,96,5)
+Queue 1: closed
+Queue 2: closed
+
+Time 23
+Waiting clients: (6,27,3) (1,55,9) (8,61,9) (2,65,8) (5,67,6) (3,68,7) (4,72,4) (10,78,3) (9,91,6) (7,96,5)
+Queue 1: closed
+Queue 2: closed
+
+Time 24
+Waiting clients: (6,27,3) (1,55,9) (8,61,9) (2,65,8) (5,67,6) (3,68,7) (4,72,4) (10,78,3) (9,91,6) (7,96,5)
+Queue 1: closed
+Queue 2: closed
+
+Time 25
+Waiting clients: (6,27,3) (1,55,9) (8,61,9) (2,65,8) (5,67,6) (3,68,7) (4,72,4) (10,78,3) (9,91,6) (7,96,5)
+Queue 1: closed
+Queue 2: closed
+
+Time 26
+Waiting clients: (6,27,3) (1,55,9) (8,61,9) (2,65,8) (5,67,6) (3,68,7) (4,72,4) (10,78,3) (9,91,6) (7,96,5)
+Queue 1: closed
+Queue 2: closed
+
+Task 6 (arr=27, srv=3) -> Queue 1
+Time 27
+Waiting clients: (1,55,9) (8,61,9) (2,65,8) (5,67,6) (3,68,7) (4,72,4) (10,78,3) (9,91,6) (7,96,5)
+Queue 1: (6,27,3)
+Queue 2: closed
+
+Time 28
+Waiting clients: (1,55,9) (8,61,9) (2,65,8) (5,67,6) (3,68,7) (4,72,4) (10,78,3) (9,91,6) (7,96,5)
+Queue 1: (6,27,2)
+Queue 2: closed
+
+Time 29
+Waiting clients: (1,55,9) (8,61,9) (2,65,8) (5,67,6) (3,68,7) (4,72,4) (10,78,3) (9,91,6) (7,96,5)
+Queue 1: (6,27,1)
+Queue 2: closed
+
+=== SIMULATION SUMMARY ===
+Tasks processed:      1
+Average waiting time: 0.00 seconds
+Average service time: 3.00 seconds
+Peak load:            11 tasks at time=27
+Time 0
+Waiting clients: (4,12,8) (3,16,9) (6,33,3) (8,38,8) (10,38,3) (9,43,3) (1,63,5) (5,63,5) (2,68,4) (7,75,3)
+Queue 1: closed
+Queue 2: closed
+
+Time 1
+Waiting clients: (4,12,8) (3,16,9) (6,33,3) (8,38,8) (10,38,3) (9,43,3) (1,63,5) (5,63,5) (2,68,4) (7,75,3)
+Queue 1: closed
+Queue 2: closed
+
+Time 2
+Waiting clients: (4,12,8) (3,16,9) (6,33,3) (8,38,8) (10,38,3) (9,43,3) (1,63,5) (5,63,5) (2,68,4) (7,75,3)
+Queue 1: closed
+Queue 2: closed
+
+Time 3
+Waiting clients: (4,12,8) (3,16,9) (6,33,3) (8,38,8) (10,38,3) (9,43,3) (1,63,5) (5,63,5) (2,68,4) (7,75,3)
+Queue 1: closed
+Queue 2: closed
+
+Time 4
+Waiting clients: (4,12,8) (3,16,9) (6,33,3) (8,38,8) (10,38,3) (9,43,3) (1,63,5) (5,63,5) (2,68,4) (7,75,3)
+Queue 1: closed
+Queue 2: closed
+
+Time 5
+Waiting clients: (4,12,8) (3,16,9) (6,33,3) (8,38,8) (10,38,3) (9,43,3) (1,63,5) (5,63,5) (2,68,4) (7,75,3)
+Queue 1: closed
+Queue 2: closed
+
+Time 6
+Waiting clients: (4,12,8) (3,16,9) (6,33,3) (8,38,8) (10,38,3) (9,43,3) (1,63,5) (5,63,5) (2,68,4) (7,75,3)
+Queue 1: closed
+Queue 2: closed
+
+Time 7
+Waiting clients: (4,12,8) (3,16,9) (6,33,3) (8,38,8) (10,38,3) (9,43,3) (1,63,5) (5,63,5) (2,68,4) (7,75,3)
+Queue 1: closed
+Queue 2: closed
+
+Time 8
+Waiting clients: (4,12,8) (3,16,9) (6,33,3) (8,38,8) (10,38,3) (9,43,3) (1,63,5) (5,63,5) (2,68,4) (7,75,3)
+Queue 1: closed
+Queue 2: closed
+
+Time 9
+Waiting clients: (4,12,8) (3,16,9) (6,33,3) (8,38,8) (10,38,3) (9,43,3) (1,63,5) (5,63,5) (2,68,4) (7,75,3)
+Queue 1: closed
+Queue 2: closed
+
+Time 10
+Waiting clients: (4,12,8) (3,16,9) (6,33,3) (8,38,8) (10,38,3) (9,43,3) (1,63,5) (5,63,5) (2,68,4) (7,75,3)
+Queue 1: closed
+Queue 2: closed
+
+Time 11
+Waiting clients: (4,12,8) (3,16,9) (6,33,3) (8,38,8) (10,38,3) (9,43,3) (1,63,5) (5,63,5) (2,68,4) (7,75,3)
+Queue 1: closed
+Queue 2: closed
+
+Task 4 (arr=12, srv=8) -> Queue 1
+Time 12
+Waiting clients: (3,16,9) (6,33,3) (8,38,8) (10,38,3) (9,43,3) (1,63,5) (5,63,5) (2,68,4) (7,75,3)
+Queue 1: (4,12,8)
+Queue 2: closed
+
+Time 13
+Waiting clients: (3,16,9) (6,33,3) (8,38,8) (10,38,3) (9,43,3) (1,63,5) (5,63,5) (2,68,4) (7,75,3)
+Queue 1: (4,12,7)
+Queue 2: closed
+
+Time 14
+Waiting clients: (3,16,9) (6,33,3) (8,38,8) (10,38,3) (9,43,3) (1,63,5) (5,63,5) (2,68,4) (7,75,3)
+Queue 1: (4,12,6)
+Queue 2: closed
+
+Time 15
+Waiting clients: (3,16,9) (6,33,3) (8,38,8) (10,38,3) (9,43,3) (1,63,5) (5,63,5) (2,68,4) (7,75,3)
+Queue 1: (4,12,5)
+Queue 2: closed
+
+Task 3 (arr=16, srv=9) -> Queue 2
+Time 16
+Waiting clients: (6,33,3) (8,38,8) (10,38,3) (9,43,3) (1,63,5) (5,63,5) (2,68,4) (7,75,3)
+Queue 1: (4,12,4)
+Queue 2: (3,16,9)
+
+Time 17
+Waiting clients: (6,33,3) (8,38,8) (10,38,3) (9,43,3) (1,63,5) (5,63,5) (2,68,4) (7,75,3)
+Queue 1: (4,12,3)
+Queue 2: (3,16,8)
+
+Time 18
+Waiting clients: (6,33,3) (8,38,8) (10,38,3) (9,43,3) (1,63,5) (5,63,5) (2,68,4) (7,75,3)
+Queue 1: (4,12,2)
+Queue 2: (3,16,7)
+
+Time 19
+Waiting clients: (6,33,3) (8,38,8) (10,38,3) (9,43,3) (1,63,5) (5,63,5) (2,68,4) (7,75,3)
+Queue 1: (4,12,1)
+Queue 2: (3,16,6)
+
+Time 20
+Waiting clients: (6,33,3) (8,38,8) (10,38,3) (9,43,3) (1,63,5) (5,63,5) (2,68,4) (7,75,3)
+Queue 1: closed
+Queue 2: (3,16,5)
+
+Time 21
+Waiting clients: (6,33,3) (8,38,8) (10,38,3) (9,43,3) (1,63,5) (5,63,5) (2,68,4) (7,75,3)
+Queue 1: closed
+Queue 2: (3,16,4)
+
+Time 22
+Waiting clients: (6,33,3) (8,38,8) (10,38,3) (9,43,3) (1,63,5) (5,63,5) (2,68,4) (7,75,3)
+Queue 1: closed
+Queue 2: (3,16,3)
+
+Time 23
+Waiting clients: (6,33,3) (8,38,8) (10,38,3) (9,43,3) (1,63,5) (5,63,5) (2,68,4) (7,75,3)
+Queue 1: closed
+Queue 2: (3,16,2)
+
+Time 24
+Waiting clients: (6,33,3) (8,38,8) (10,38,3) (9,43,3) (1,63,5) (5,63,5) (2,68,4) (7,75,3)
+Queue 1: closed
+Queue 2: (3,16,1)
+
+Time 25
+Waiting clients: (6,33,3) (8,38,8) (10,38,3) (9,43,3) (1,63,5) (5,63,5) (2,68,4) (7,75,3)
+Queue 1: closed
+Queue 2: closed
+
+Time 26
+Waiting clients: (6,33,3) (8,38,8) (10,38,3) (9,43,3) (1,63,5) (5,63,5) (2,68,4) (7,75,3)
+Queue 1: closed
+Queue 2: closed
+
+Time 27
+Waiting clients: (6,33,3) (8,38,8) (10,38,3) (9,43,3) (1,63,5) (5,63,5) (2,68,4) (7,75,3)
+Queue 1: closed
+Queue 2: closed
+
+Time 28
+Waiting clients: (6,33,3) (8,38,8) (10,38,3) (9,43,3) (1,63,5) (5,63,5) (2,68,4) (7,75,3)
+Queue 1: closed
+Queue 2: closed
+
+Time 29
+Waiting clients: (6,33,3) (8,38,8) (10,38,3) (9,43,3) (1,63,5) (5,63,5) (2,68,4) (7,75,3)
+Queue 1: closed
+Queue 2: closed
+
+=== SIMULATION SUMMARY ===
+Tasks processed:      2
+Average waiting time: 0.00 seconds
+Average service time: 8.50 seconds
+Peak load:            11 tasks at time=12
+Time 0
+Waiting clients: (8,13,8) (2,17,6) (9,17,9) (6,21,3) (10,21,3) (7,25,7) (3,36,8) (1,51,5) (5,57,4) (4,80,9)
+Queue 1: closed
+Queue 2: closed
+
+Time 1
+Waiting clients: (8,13,8) (2,17,6) (9,17,9) (6,21,3) (10,21,3) (7,25,7) (3,36,8) (1,51,5) (5,57,4) (4,80,9)
+Queue 1: closed
+Queue 2: closed
+
+Time 2
+Waiting clients: (8,13,8) (2,17,6) (9,17,9) (6,21,3) (10,21,3) (7,25,7) (3,36,8) (1,51,5) (5,57,4) (4,80,9)
+Queue 1: closed
+Queue 2: closed
+
+Time 3
+Waiting clients: (8,13,8) (2,17,6) (9,17,9) (6,21,3) (10,21,3) (7,25,7) (3,36,8) (1,51,5) (5,57,4) (4,80,9)
+Queue 1: closed
+Queue 2: closed
+
+Time 4
+Waiting clients: (8,13,8) (2,17,6) (9,17,9) (6,21,3) (10,21,3) (7,25,7) (3,36,8) (1,51,5) (5,57,4) (4,80,9)
+Queue 1: closed
+Queue 2: closed
+
+Time 5
+Waiting clients: (8,13,8) (2,17,6) (9,17,9) (6,21,3) (10,21,3) (7,25,7) (3,36,8) (1,51,5) (5,57,4) (4,80,9)
+Queue 1: closed
+Queue 2: closed
+
+Time 6
+Waiting clients: (8,13,8) (2,17,6) (9,17,9) (6,21,3) (10,21,3) (7,25,7) (3,36,8) (1,51,5) (5,57,4) (4,80,9)
+Queue 1: closed
+Queue 2: closed
+
+Time 7
+Waiting clients: (8,13,8) (2,17,6) (9,17,9) (6,21,3) (10,21,3) (7,25,7) (3,36,8) (1,51,5) (5,57,4) (4,80,9)
+Queue 1: closed
+Queue 2: closed
+
+Time 8
+Waiting clients: (8,13,8) (2,17,6) (9,17,9) (6,21,3) (10,21,3) (7,25,7) (3,36,8) (1,51,5) (5,57,4) (4,80,9)
+Queue 1: closed
+Queue 2: closed
+
+Time 9
+Waiting clients: (8,13,8) (2,17,6) (9,17,9) (6,21,3) (10,21,3) (7,25,7) (3,36,8) (1,51,5) (5,57,4) (4,80,9)
+Queue 1: closed
+Queue 2: closed
+
+Time 10
+Waiting clients: (8,13,8) (2,17,6) (9,17,9) (6,21,3) (10,21,3) (7,25,7) (3,36,8) (1,51,5) (5,57,4) (4,80,9)
+Queue 1: closed
+Queue 2: closed
+
+Time 11
+Waiting clients: (8,13,8) (2,17,6) (9,17,9) (6,21,3) (10,21,3) (7,25,7) (3,36,8) (1,51,5) (5,57,4) (4,80,9)
+Queue 1: closed
+Queue 2: closed
+
+Time 12
+Waiting clients: (8,13,8) (2,17,6) (9,17,9) (6,21,3) (10,21,3) (7,25,7) (3,36,8) (1,51,5) (5,57,4) (4,80,9)
+Queue 1: closed
+Queue 2: closed
+
+Task 8 (arr=13, srv=8) -> Queue 1
+Time 13
+Waiting clients: (2,17,6) (9,17,9) (6,21,3) (10,21,3) (7,25,7) (3,36,8) (1,51,5) (5,57,4) (4,80,9)
+Queue 1: (8,13,8)
+Queue 2: closed
+
+Time 14
+Waiting clients: (2,17,6) (9,17,9) (6,21,3) (10,21,3) (7,25,7) (3,36,8) (1,51,5) (5,57,4) (4,80,9)
+Queue 1: (8,13,7)
+Queue 2: closed
+
+Time 15
+Waiting clients: (2,17,6) (9,17,9) (6,21,3) (10,21,3) (7,25,7) (3,36,8) (1,51,5) (5,57,4) (4,80,9)
+Queue 1: (8,13,6)
+Queue 2: closed
+
+Time 16
+Waiting clients: (2,17,6) (9,17,9) (6,21,3) (10,21,3) (7,25,7) (3,36,8) (1,51,5) (5,57,4) (4,80,9)
+Queue 1: (8,13,5)
+Queue 2: closed
+
+Task 2 (arr=17, srv=6) -> Queue 2
+Task 9 (arr=17, srv=9) -> Queue 1
+Time 17
+Waiting clients: (6,21,3) (10,21,3) (7,25,7) (3,36,8) (1,51,5) (5,57,4) (4,80,9)
+Queue 1: (8,13,4) (9,17,9)
+Queue 2: (2,17,6)
+
+Time 18
+Waiting clients: (6,21,3) (10,21,3) (7,25,7) (3,36,8) (1,51,5) (5,57,4) (4,80,9)
+Queue 1: (8,13,3) (9,17,9)
+Queue 2: (2,17,5)
+
+Time 19
+Waiting clients: (6,21,3) (10,21,3) (7,25,7) (3,36,8) (1,51,5) (5,57,4) (4,80,9)
+Queue 1: (8,13,2) (9,17,9)
+Queue 2: (2,17,4)
+
+Time 20
+Waiting clients: (6,21,3) (10,21,3) (7,25,7) (3,36,8) (1,51,5) (5,57,4) (4,80,9)
+Queue 1: (8,13,1) (9,17,9)
+Queue 2: (2,17,3)
+
+Task 6 (arr=21, srv=3) -> Queue 2
+Task 10 (arr=21, srv=3) -> Queue 2
+Time 21
+Waiting clients: (7,25,7) (3,36,8) (1,51,5) (5,57,4) (4,80,9)
+Queue 1: (9,17,9)
+Queue 2: (2,17,2) (6,21,3) (10,21,3)
+
+Time 22
+Waiting clients: (7,25,7) (3,36,8) (1,51,5) (5,57,4) (4,80,9)
+Queue 1: (9,17,8)
+Queue 2: (2,17,1) (6,21,3) (10,21,3)
+
+Time 23
+Waiting clients: (7,25,7) (3,36,8) (1,51,5) (5,57,4) (4,80,9)
+Queue 1: (9,17,7)
+Queue 2: (6,21,3) (10,21,3)
+
+Time 24
+Waiting clients: (7,25,7) (3,36,8) (1,51,5) (5,57,4) (4,80,9)
+Queue 1: (9,17,6)
+Queue 2: (6,21,2) (10,21,3)
+
+Task 7 (arr=25, srv=7) -> Queue 2
+Time 25
+Waiting clients: (3,36,8) (1,51,5) (5,57,4) (4,80,9)
+Queue 1: (9,17,5)
+Queue 2: (6,21,1) (10,21,3) (7,25,7)
+
+Time 26
+Waiting clients: (3,36,8) (1,51,5) (5,57,4) (4,80,9)
+Queue 1: (9,17,4)
+Queue 2: (10,21,3) (7,25,7)
+
+Time 27
+Waiting clients: (3,36,8) (1,51,5) (5,57,4) (4,80,9)
+Queue 1: (9,17,3)
+Queue 2: (10,21,2) (7,25,7)
+
+Time 28
+Waiting clients: (3,36,8) (1,51,5) (5,57,4) (4,80,9)
+Queue 1: (9,17,2)
+Queue 2: (10,21,1) (7,25,7)
+
+Time 29
+Waiting clients: (3,36,8) (1,51,5) (5,57,4) (4,80,9)
+Queue 1: (9,17,1)
+Queue 2: (7,25,7)
+
+=== SIMULATION SUMMARY ===
+Tasks processed:      6
+Average waiting time: 2.50 seconds
+Average service time: 6.00 seconds
+Peak load:            12 tasks at time=17
+Time 0
+Waiting clients: (4,12,6) (1,34,9) (10,34,9) (8,42,9) (3,49,6) (9,58,3) (2,70,4) (7,76,6) (6,84,3) (5,90,6)
+Queue 1: closed
+Queue 2: closed
+
+Time 1
+Waiting clients: (4,12,6) (1,34,9) (10,34,9) (8,42,9) (3,49,6) (9,58,3) (2,70,4) (7,76,6) (6,84,3) (5,90,6)
+Queue 1: closed
+Queue 2: closed
+
+Time 2
+Waiting clients: (4,12,6) (1,34,9) (10,34,9) (8,42,9) (3,49,6) (9,58,3) (2,70,4) (7,76,6) (6,84,3) (5,90,6)
+Queue 1: closed
+Queue 2: closed
+
+Time 3
+Waiting clients: (4,12,6) (1,34,9) (10,34,9) (8,42,9) (3,49,6) (9,58,3) (2,70,4) (7,76,6) (6,84,3) (5,90,6)
+Queue 1: closed
+Queue 2: closed
+
+Time 4
+Waiting clients: (4,12,6) (1,34,9) (10,34,9) (8,42,9) (3,49,6) (9,58,3) (2,70,4) (7,76,6) (6,84,3) (5,90,6)
+Queue 1: closed
+Queue 2: closed
+
+Time 5
+Waiting clients: (4,12,6) (1,34,9) (10,34,9) (8,42,9) (3,49,6) (9,58,3) (2,70,4) (7,76,6) (6,84,3) (5,90,6)
+Queue 1: closed
+Queue 2: closed
+
+Time 6
+Waiting clients: (4,12,6) (1,34,9) (10,34,9) (8,42,9) (3,49,6) (9,58,3) (2,70,4) (7,76,6) (6,84,3) (5,90,6)
+Queue 1: closed
+Queue 2: closed
+
+Time 7
+Waiting clients: (4,12,6) (1,34,9) (10,34,9) (8,42,9) (3,49,6) (9,58,3) (2,70,4) (7,76,6) (6,84,3) (5,90,6)
+Queue 1: closed
+Queue 2: closed
+
+Time 8
+Waiting clients: (4,12,6) (1,34,9) (10,34,9) (8,42,9) (3,49,6) (9,58,3) (2,70,4) (7,76,6) (6,84,3) (5,90,6)
+Queue 1: closed
+Queue 2: closed
+
+Time 9
+Waiting clients: (4,12,6) (1,34,9) (10,34,9) (8,42,9) (3,49,6) (9,58,3) (2,70,4) (7,76,6) (6,84,3) (5,90,6)
+Queue 1: closed
+Queue 2: closed
+
+Time 10
+Waiting clients: (4,12,6) (1,34,9) (10,34,9) (8,42,9) (3,49,6) (9,58,3) (2,70,4) (7,76,6) (6,84,3) (5,90,6)
+Queue 1: closed
+Queue 2: closed
+
+Time 11
+Waiting clients: (4,12,6) (1,34,9) (10,34,9) (8,42,9) (3,49,6) (9,58,3) (2,70,4) (7,76,6) (6,84,3) (5,90,6)
+Queue 1: closed
+Queue 2: closed
+
+Task 4 (arr=12, srv=6) -> Queue 1
+Time 12
+Waiting clients: (1,34,9) (10,34,9) (8,42,9) (3,49,6) (9,58,3) (2,70,4) (7,76,6) (6,84,3) (5,90,6)
+Queue 1: (4,12,6)
+Queue 2: closed
+
+Time 13
+Waiting clients: (1,34,9) (10,34,9) (8,42,9) (3,49,6) (9,58,3) (2,70,4) (7,76,6) (6,84,3) (5,90,6)
+Queue 1: (4,12,5)
+Queue 2: closed
+
+Time 14
+Waiting clients: (1,34,9) (10,34,9) (8,42,9) (3,49,6) (9,58,3) (2,70,4) (7,76,6) (6,84,3) (5,90,6)
+Queue 1: (4,12,4)
+Queue 2: closed
+
+Time 15
+Waiting clients: (1,34,9) (10,34,9) (8,42,9) (3,49,6) (9,58,3) (2,70,4) (7,76,6) (6,84,3) (5,90,6)
+Queue 1: (4,12,3)
+Queue 2: closed
+
+Time 16
+Waiting clients: (1,34,9) (10,34,9) (8,42,9) (3,49,6) (9,58,3) (2,70,4) (7,76,6) (6,84,3) (5,90,6)
+Queue 1: (4,12,2)
+Queue 2: closed
+
+Time 17
+Waiting clients: (1,34,9) (10,34,9) (8,42,9) (3,49,6) (9,58,3) (2,70,4) (7,76,6) (6,84,3) (5,90,6)
+Queue 1: (4,12,1)
+Queue 2: closed
+
+Time 18
+Waiting clients: (1,34,9) (10,34,9) (8,42,9) (3,49,6) (9,58,3) (2,70,4) (7,76,6) (6,84,3) (5,90,6)
+Queue 1: closed
+Queue 2: closed
+
+Time 19
+Waiting clients: (1,34,9) (10,34,9) (8,42,9) (3,49,6) (9,58,3) (2,70,4) (7,76,6) (6,84,3) (5,90,6)
+Queue 1: closed
+Queue 2: closed
+
+Time 20
+Waiting clients: (1,34,9) (10,34,9) (8,42,9) (3,49,6) (9,58,3) (2,70,4) (7,76,6) (6,84,3) (5,90,6)
+Queue 1: closed
+Queue 2: closed
+
+Time 21
+Waiting clients: (1,34,9) (10,34,9) (8,42,9) (3,49,6) (9,58,3) (2,70,4) (7,76,6) (6,84,3) (5,90,6)
+Queue 1: closed
+Queue 2: closed
+
+Time 22
+Waiting clients: (1,34,9) (10,34,9) (8,42,9) (3,49,6) (9,58,3) (2,70,4) (7,76,6) (6,84,3) (5,90,6)
+Queue 1: closed
+Queue 2: closed
+
+Time 23
+Waiting clients: (1,34,9) (10,34,9) (8,42,9) (3,49,6) (9,58,3) (2,70,4) (7,76,6) (6,84,3) (5,90,6)
+Queue 1: closed
+Queue 2: closed
+
+Time 24
+Waiting clients: (1,34,9) (10,34,9) (8,42,9) (3,49,6) (9,58,3) (2,70,4) (7,76,6) (6,84,3) (5,90,6)
+Queue 1: closed
+Queue 2: closed
+
+Time 25
+Waiting clients: (1,34,9) (10,34,9) (8,42,9) (3,49,6) (9,58,3) (2,70,4) (7,76,6) (6,84,3) (5,90,6)
+Queue 1: closed
+Queue 2: closed
+
+Time 26
+Waiting clients: (1,34,9) (10,34,9) (8,42,9) (3,49,6) (9,58,3) (2,70,4) (7,76,6) (6,84,3) (5,90,6)
+Queue 1: closed
+Queue 2: closed
+
+Time 27
+Waiting clients: (1,34,9) (10,34,9) (8,42,9) (3,49,6) (9,58,3) (2,70,4) (7,76,6) (6,84,3) (5,90,6)
+Queue 1: closed
+Queue 2: closed
+
+Time 28
+Waiting clients: (1,34,9) (10,34,9) (8,42,9) (3,49,6) (9,58,3) (2,70,4) (7,76,6) (6,84,3) (5,90,6)
+Queue 1: closed
+Queue 2: closed
+
+Time 29
+Waiting clients: (1,34,9) (10,34,9) (8,42,9) (3,49,6) (9,58,3) (2,70,4) (7,76,6) (6,84,3) (5,90,6)
+Queue 1: closed
+Queue 2: closed
+
+=== SIMULATION SUMMARY ===
+Tasks processed:      1
+Average waiting time: 0.00 seconds
+Average service time: 6.00 seconds
+Peak load:            11 tasks at time=12
+Time 0
+Waiting clients: (3,5,5) (9,5,7) (7,6,5) (6,7,9) (1,8,4) (2,8,3) (4,9,6) (5,10,9) (8,10,9) (10,10,7)
+Queue 1: closed
+Queue 2: closed
+
+Time 1
+Waiting clients: (3,5,5) (9,5,7) (7,6,5) (6,7,9) (1,8,4) (2,8,3) (4,9,6) (5,10,9) (8,10,9) (10,10,7)
+Queue 1: closed
+Queue 2: closed
+
+Time 2
+Waiting clients: (3,5,5) (9,5,7) (7,6,5) (6,7,9) (1,8,4) (2,8,3) (4,9,6) (5,10,9) (8,10,9) (10,10,7)
+Queue 1: closed
+Queue 2: closed
+
+Time 3
+Waiting clients: (3,5,5) (9,5,7) (7,6,5) (6,7,9) (1,8,4) (2,8,3) (4,9,6) (5,10,9) (8,10,9) (10,10,7)
+Queue 1: closed
+Queue 2: closed
+
+Time 4
+Waiting clients: (3,5,5) (9,5,7) (7,6,5) (6,7,9) (1,8,4) (2,8,3) (4,9,6) (5,10,9) (8,10,9) (10,10,7)
+Queue 1: closed
+Queue 2: closed
+
+Task 3 (arr=5, srv=5) -> Queue 1
+Task 9 (arr=5, srv=7) -> Queue 2
+Time 5
+Waiting clients: (7,6,5) (6,7,9) (1,8,4) (2,8,3) (4,9,6) (5,10,9) (8,10,9) (10,10,7)
+Queue 1: (3,5,5)
+Queue 2: (9,5,7)
+
+Task 7 (arr=6, srv=5) -> Queue 1
+Time 6
+Waiting clients: (6,7,9) (1,8,4) (2,8,3) (4,9,6) (5,10,9) (8,10,9) (10,10,7)
+Queue 1: (3,5,4) (7,6,5)
+Queue 2: (9,5,6)
+
+Task 6 (arr=7, srv=9) -> Queue 2
+Time 7
+Waiting clients: (1,8,4) (2,8,3) (4,9,6) (5,10,9) (8,10,9) (10,10,7)
+Queue 1: (3,5,3) (7,6,5)
+Queue 2: (9,5,5) (6,7,9)
+
+Task 1 (arr=8, srv=4) -> Queue 1
+Task 2 (arr=8, srv=3) -> Queue 1
+Time 8
+Waiting clients: (4,9,6) (5,10,9) (8,10,9) (10,10,7)
+Queue 1: (3,5,2) (7,6,5) (1,8,4) (2,8,3)
+Queue 2: (9,5,4) (6,7,9)
+
+Task 4 (arr=9, srv=6) -> Queue 2
+Time 9
+Waiting clients: (5,10,9) (8,10,9) (10,10,7)
+Queue 1: (3,5,1) (7,6,5) (1,8,4) (2,8,3)
+Queue 2: (9,5,3) (6,7,9) (4,9,6)
+
+Task 5 (arr=10, srv=9) -> Queue 1
+Task 8 (arr=10, srv=9) -> Queue 2
+Task 10 (arr=10, srv=7) -> Queue 1
+Time 10
+Waiting clients: none
+Queue 1: (7,6,5) (1,8,4) (2,8,3) (5,10,9) (10,10,7)
+Queue 2: (9,5,2) (6,7,9) (4,9,6) (8,10,9)
+
+Time 11
+Waiting clients: none
+Queue 1: (7,6,4) (1,8,4) (2,8,3) (5,10,9) (10,10,7)
+Queue 2: (9,5,1) (6,7,9) (4,9,6) (8,10,9)
+
+Time 12
+Waiting clients: none
+Queue 1: (7,6,3) (1,8,4) (2,8,3) (5,10,9) (10,10,7)
+Queue 2: (6,7,9) (4,9,6) (8,10,9)
+
+Time 13
+Waiting clients: none
+Queue 1: (7,6,2) (1,8,4) (2,8,3) (5,10,9) (10,10,7)
+Queue 2: (6,7,8) (4,9,6) (8,10,9)
+
+Time 14
+Waiting clients: none
+Queue 1: (7,6,1) (1,8,4) (2,8,3) (5,10,9) (10,10,7)
+Queue 2: (6,7,7) (4,9,6) (8,10,9)
+
+Time 15
+Waiting clients: none
+Queue 1: (1,8,4) (2,8,3) (5,10,9) (10,10,7)
+Queue 2: (6,7,6) (4,9,6) (8,10,9)
+
+Time 16
+Waiting clients: none
+Queue 1: (1,8,3) (2,8,3) (5,10,9) (10,10,7)
+Queue 2: (6,7,5) (4,9,6) (8,10,9)
+
+Time 17
+Waiting clients: none
+Queue 1: (1,8,2) (2,8,3) (5,10,9) (10,10,7)
+Queue 2: (6,7,4) (4,9,6) (8,10,9)
+
+Time 18
+Waiting clients: none
+Queue 1: (1,8,1) (2,8,3) (5,10,9) (10,10,7)
+Queue 2: (6,7,3) (4,9,6) (8,10,9)
+
+Time 19
+Waiting clients: none
+Queue 1: (2,8,3) (5,10,9) (10,10,7)
+Queue 2: (6,7,2) (4,9,6) (8,10,9)
+
+Time 20
+Waiting clients: none
+Queue 1: (2,8,2) (5,10,9) (10,10,7)
+Queue 2: (6,7,1) (4,9,6) (8,10,9)
+
+Time 21
+Waiting clients: none
+Queue 1: (2,8,1) (5,10,9) (10,10,7)
+Queue 2: (4,9,6) (8,10,9)
+
+Time 22
+Waiting clients: none
+Queue 1: (5,10,9) (10,10,7)
+Queue 2: (4,9,5) (8,10,9)
+
+Time 23
+Waiting clients: none
+Queue 1: (5,10,8) (10,10,7)
+Queue 2: (4,9,4) (8,10,9)
+
+Time 24
+Waiting clients: none
+Queue 1: (5,10,7) (10,10,7)
+Queue 2: (4,9,3) (8,10,9)
+
+Time 25
+Waiting clients: none
+Queue 1: (5,10,6) (10,10,7)
+Queue 2: (4,9,2) (8,10,9)
+
+Time 26
+Waiting clients: none
+Queue 1: (5,10,5) (10,10,7)
+Queue 2: (4,9,1) (8,10,9)
+
